@@ -1,0 +1,14 @@
+# src/main/resources/application-dev.properties.example
+#
+# COPY THIS FILE to 'application-dev.properties'
+# and fill in your local database credentials.
+# 'application-dev.properties' is gitignored.
+#
+
+server.address=SERVER_HOST
+server.port=SERVER_PORT
+
+spring.jpa.properties.hibernate.default_schema=DB_SCHEMA
+spring.datasource.url=jdbc:postgresql://DB_HOST:DB_PORT/WeatherSteam
+spring.datasource.username=DB_USER
+spring.datasource.password=DB_PASSWORD
