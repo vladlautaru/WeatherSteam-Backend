@@ -25,12 +25,12 @@ public class UserService {
     }
 
     public UserDto registerUser(UserDto userDto) {
-        User user = new User();
-
-        user.setName(userDto.getName());
-        user.setPassword(passwordEncoder.encode(userDto.getPassword()));
-        user.setSteamId(userDto.getSteamId());
-        user.setVanityUrlName(userDto.getVanityUrlName());
+        User user = User.builder()
+                .name(userDto.getName())
+                .password(passwordEncoder.encode(userDto.getPassword()))
+                .steamId(userDto.getSteamId())
+                .vanityUrlName(userDto.getVanityUrlName())
+                .build();
 
         User savedUser = userRepository.save(user);
 
