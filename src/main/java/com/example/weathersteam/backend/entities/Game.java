@@ -20,12 +20,12 @@ public class Game {
     @Column(nullable = false, unique = true)
     private Long steamGameId;
 
-    @Column(nullable = false, unique = true)
+    @Column(nullable = false)
     private String title;
 
-    @Column(nullable = false, unique = true)
+    @Column(unique = true)
     private String imageUrl;
 
-    @Column(nullable = false)
+    @Column
     private String tags;
 }
